@@ -1,1 +1,3 @@
 Hello this is b2 from first.
+Hello this is b2 from second branch.
+
